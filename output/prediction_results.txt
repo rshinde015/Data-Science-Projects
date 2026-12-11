@@ -1,0 +1,7 @@
+===== UPI FRAUD DETECTION SYSTEM =====
+Enter Transaction Time: 100
+Enter Transaction Amount: 5000
+
+===== PREDICTION RESULT =====
+SUCCESS: GENUINE TRANSACTION!
+Transaction Amount: 5000.0
